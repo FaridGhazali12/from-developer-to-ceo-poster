@@ -2,7 +2,7 @@
 
 ![From Developer to CEO flyer](flyer.png)
 
-A one-page team reflection flyer on UTM's TIS Webinar, Industry Talk 1 (26 October 2026), by Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak, CEO of AR Mechatronics PLT.
+A one-page team reflection poster on UTM's TIS Webinar, Industry Talk 1 (26 October 2026), by Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak, CEO of AR Mechatronics PLT.
 
 > "Your app works. Who will pay for it?"
 
